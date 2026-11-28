@@ -13,3 +13,4 @@ override.tf.json
 *_override.tf
 backend.hcl
 !backend.hcl.example
+scratch/
