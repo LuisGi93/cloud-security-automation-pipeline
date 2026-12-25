@@ -1,3 +1,4 @@
+# Terraform
 .terraform/
 *.tfstate
 *.tfstate.backup
@@ -13,4 +14,26 @@ override.tf.json
 *_override.tf
 backend.hcl
 !backend.hcl.example
+
+# Python
+__pycache__/
+*.py[cod]
+/sg_remediation.zip
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Local experiments
 scratch/
